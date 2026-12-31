@@ -1,11 +1,13 @@
 
 <div align="center">
 
-# ✧ Pair | Scientist888 ✧
 
-Food Science · Independent Development · Technology
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=32&pause=1000&color=C58BAA&center=true&vCenter=true&repeat=false&width=650&height=55&duration=1&lines=%E2%9C%A7+Pair+%7C+Scientist888+%E2%9C%A7" alt="Pair | Scientist888" />
 
-*Where science meets code.*
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=17&color=C5A4D5&center=true&vCenter=true&repeat=false&width=650&height=35&duration=1&lines=Food+Science+%C2%B7+Independent+Development+%C2%B7+Technology" alt="Food Science · Independent Development · Technology" />
+
+**_Where science meets code._**
+
 
 ![Science](https://img.shields.io/badge/Science-C58BAA?style=for-the-badge)
 ![Technology](https://img.shields.io/badge/Technology-967BB6?style=for-the-badge)
