@@ -1,7 +1,11 @@
 
 <div align="center">
 
-<img src="assets/header.png" alt="Pair | Scientist888 — Where science meets code" width="100%">
+# ✧ Pair | Scientist888 ✧
+
+Food Science · Independent Development · Technology
+
+*Where science meets code.*
 
 ![Science](https://img.shields.io/badge/Science-C58BAA?style=for-the-badge)
 ![Technology](https://img.shields.io/badge/Technology-967BB6?style=for-the-badge)
